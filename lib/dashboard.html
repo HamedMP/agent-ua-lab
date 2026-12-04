@@ -1,0 +1,69 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agent UA lab</title>
+<style>
+:root{--ink:#e7e5e4;--mute:#a8a29e;--line:#3f3a36;--bg:#1c1917;--card:#292524;--ok:#4ade80;--no:#f87171;--warn:#fbbf24;--acc:#5eead4}
+*{box-sizing:border-box}body{margin:0;font:13px/1.45 ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--bg);color:var(--ink)}
+header{display:flex;gap:16px;align-items:center;padding:10px 16px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:2}
+h1{font-size:14px;margin:0}header .sp{flex:1}button,select,input{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:4px 8px;font:inherit}
+.runs{display:grid;grid-template-columns:repeat(auto-fill,minmax(440px,1fr));gap:12px;padding:12px 16px}
+.run{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;cursor:pointer}.run.sel{border-color:var(--acc)}
+.run h2{font-size:14px;margin:0 0 4px;color:var(--acc)}.run .t{color:var(--mute);font-size:11px}
+.kv{display:grid;grid-template-columns:110px 1fr;gap:2px 8px;margin-top:6px}.kv b{color:var(--mute);font-weight:400}
+.y{color:var(--ok)}.n{color:var(--no)}.w{color:var(--warn)}.pill{display:inline-block;border:1px solid var(--line);border-radius:10px;padding:0 6px;margin:1px 2px 1px 0;font-size:11px}
+table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid var(--line);padding:4px 8px;text-align:left;vertical-align:top}
+th{color:var(--mute);font-weight:400;position:sticky;top:45px;background:var(--bg)}tr.ev{cursor:pointer}tr.ev:hover{background:#2f2a27}
+.stream{padding:0 16px 40px}pre{white-space:pre-wrap;word-break:break-all;margin:0;font-size:11px;color:#d6d3d1;background:#0c0a09;padding:8px;border-radius:4px}
+.k-page{color:#fff}.k-ad{color:#fbbf24}.k-beacon{color:#5eead4}.k-probe-img,.k-probe-css,.k-css,.k-js,.k-vcode{color:#a5b4fc}.k-robots,.k-llms,.k-sitemap{color:#f9a8d4}.k-trap{color:#f87171}.k-order,.k-cart-add{color:#4ade80}
+.ua{max-width:520px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:inline-block;vertical-align:bottom}
+</style></head><body>
+<header><h1>Agent UA lab</h1><span id="stat" class="t"></span><span class="sp"></span>
+<label>run <select id="runSel"><option value="">all</option></select></label>
+<label><input type="checkbox" id="hideAssets"> pages + beacons + ads only</label>
+<label><input type="checkbox" id="hideSelf" checked> hide my selftests</label>
+<button id="pause">pause</button></header>
+<div class="runs" id="runs"></div>
+<div class="stream"><table><thead><tr><th>time</th><th>run</th><th>kind</th><th>request</th><th>who</th><th>ip</th></tr></thead><tbody id="tb"></tbody></table></div>
+<script>
+const KEY=new URLSearchParams(location.search).get('key');let last=0,paused=false,all=[],sel='';
+const $=s=>document.querySelector(s);const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const yn=v=>v?'<span class="y">yes</span>':'<span class="n">no</span>';
+const t=s=>s?s.slice(11,19):'';
+$('#pause').onclick=()=>{paused=!paused;$('#pause').textContent=paused?'resume':'pause'};
+$('#runSel').onchange=e=>{sel=e.target.value;renderStream();renderRuns(window._sum||[])};
+$('#hideAssets').onchange=renderStream;$('#hideSelf').onchange=()=>{renderStream();renderRuns(window._sum||[])};const isSelf=r=>$('#hideSelf').checked&&String(r).startsWith('selftest');
+function ads(a){const f=(n,o)=>Object.entries(o).map(([k,v])=>`${k}:<span class="${v?'y':'n'}">${v}</span>`).join(' ');
+ return `static[${f('s',a.static)}]<br>/ads/ JS[${f('a',a.adpath)}]<br>neutral JS[${f('n',a.neutral)}]`}
+function fpLine(fp){if(!fp)return '<span class="n">no JS beacon</span>';
+ const wd=fp.webdriver?'<span class="n">webdriver=true</span>':'<span class="y">webdriver=false</span>';
+ return `${wd} vp ${fp.viewport?.w}x${fp.viewport?.h} (outer ${fp.viewport?.ow}x${fp.viewport?.oh}) screen ${fp.screen?.w}x${fp.screen?.h}@${fp.screen?.dpr}<br>tz ${esc(fp.tz)} lang ${esc((fp.languages||[]).join(','))} hw ${fp.hw} plugins ${fp.plugins} touch ${fp.touch}<br>webgl ${esc(fp.webgl?.renderer||fp.webgl)}<br>uad ${esc(fp.uad?(fp.uad.brands||[]).map(b=>b.brand+' '+b.version).join(', ')+' / '+fp.uad.platform:'none')}`}
+function renderRuns(sum){window._sum=sum;const opts=['<option value="">all</option>'].concat(sum.map(r=>`<option ${r.run===sel?'selected':''}>${esc(r.run)}</option>`));
+ const s=$('#runSel');if(s.options.length!==opts.length)s.innerHTML=opts.join('');
+ $('#runs').innerHTML=sum.filter(r=>(!sel||r.run===sel)&&!isSelf(r.run)).map(r=>`<div class="run ${r.run===sel?'sel':''}" data-run="${esc(r.run)}"><h2>${esc(r.run)}</h2>
+ <div class="t">${esc(r.first)} → ${t(r.last)} · ${r.requests} requests · ${r.pages.length} page views</div><div class="kv">
+ <b>who</b><span>${Object.entries(r.classes).map(([k,v])=>`<span class="pill">${esc(k)} ×${v}</span>`).join('')}</span>
+ <b>user agents</b><span>${Object.entries(r.uas).map(([k,v])=>`<div><span class="ua" title="${esc(k)}">${esc(k)}</span> ×${v}</div>`).join('')}</span>
+ <b>ips</b><span>${Object.entries(r.ips).map(([k,v])=>`<span class="pill">${esc(k)} ×${v}</span>`).join('')}</span>
+ <b>ran JS</b><span>${yn(r.js)} · css ${r.resources.css} · css-img ${r.resources.cssProbe} · img ${r.resources.imgProbe} · noscript ${r.resources.noscriptProbe} · code fetch ${r.resources.vcode}</span>
+ <b>browser</b><span>${fpLine(r.fingerprint)}</span>
+ <b>interaction</b><span>mouse ${r.activity.mousemove} · clicks ${r.activity.clicks} · keys ${r.activity.keys} · scroll ${r.activity.scrollMax}% · untrusted ${r.activity.untrusted} · dwell ${(r.activity.dwellMs/1000).toFixed(0)}s</span>
+ <b>meta files</b><span>robots ${r.meta.robots} · llms.txt ${r.meta.llms} · sitemap ${r.meta.sitemap} · favicon ${r.meta.favicon} · <span class="${r.meta.trap?'n':''}">hidden-link ${r.meta.trap}</span></span>
+ <b>ads</b><span>${ads(r.ads)}</span>
+ <b>shop</b><span>cookies back ${yn(r.cookiesReturned)} · cart adds ${r.cartAdds} · orders ${r.orders.map(o=>`<span class="pill">${esc(o.number)} ${esc(o.promo||'no promo')}${o.promo?(o.promoValid?' ✓':' ✗'):''} $${o.total}</span>`).join('')||0}</span>
+ <b>pages</b><span>${r.pages.slice(-12).map(esc).join('<br>')}</span></div></div>`).join('')||'<p>No traffic yet.</p>';
+ document.querySelectorAll('.run').forEach(el=>el.onclick=()=>{sel=sel===el.dataset.run?'':el.dataset.run;$('#runSel').value=sel;renderStream();renderRuns(sum)})}
+function row(e){const kind=e.type==='beacon'?'beacon':e.type==='rdns'?'rdns':e.kind;
+ const req=e.type==='beacon'?`${esc(e.data?.kind)} ${esc(e.data?.page)}`:e.type==='rdns'?esc(e.name):`${esc(e.method)} ${esc(e.path)}${e.ad?` <span class="k-ad">[${e.ad.family}/${e.ad.slot}/${e.ad.ev}]</span>`:''}`;
+ const who=e.cls?`${esc(e.cls.label)} <span class="t">${esc(e.cls.kind)}</span>`:'';
+ return `<tr class="ev" data-id="${e.id}"><td>${t(e.ts)}</td><td>${esc(e.run)}</td><td class="k-${kind}">${kind}</td><td>${req}</td><td>${who}</td><td>${esc(e.ip||'')}</td></tr>`}
+function renderStream(){const only=$('#hideAssets').checked;
+ const rows=all.filter(e=>(!sel||e.run===sel)&&!isSelf(e.run)&&(!only||e.type==='beacon'||['page','ad','order','cart-add','trap','robots','llms'].includes(e.kind))).slice(-500).reverse();
+ $('#tb').innerHTML=rows.map(row).join('');
+ document.querySelectorAll('tr.ev').forEach(tr=>tr.onclick=()=>{const n=tr.nextElementSibling;if(n&&n.classList.contains('det')){n.remove();return}
+  const e=all.find(x=>x.id==tr.dataset.id);const d=document.createElement('tr');d.className='det';d.innerHTML=`<td colspan="6"><pre>${esc(JSON.stringify(e,null,2))}</pre></td>`;tr.after(d)})}
+async function tick(){if(paused)return;try{
+ const r=await fetch(`/__lab/api/events?key=${KEY}&since=${last}`).then(r=>r.json());
+ if(r.events.length){all=all.concat(r.events).slice(-5000);last=r.last;renderStream()}
+ renderRuns(await fetch(`/__lab/api/summary?key=${KEY}`).then(r=>r.json()));
+ $('#stat').textContent=`${all.length} events · updated ${new Date().toLocaleTimeString()}`}catch(e){$('#stat').textContent='offline: '+e}}
+tick();setInterval(tick,2500);
+</script></body></html>

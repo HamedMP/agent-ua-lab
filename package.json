@@ -1,0 +1,19 @@
+{
+  "name": "agent-ua-lab",
+  "version": "1.0.0",
+  "description": "A fake blog, shop and TV store that logs how personal AI agents (Dot, Grok, Instinct, ChatGPT...) identify themselves, browse, and react to ads.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.mjs",
+    "tunnel": "./start.sh",
+    "watch": "node tools/watch.mjs",
+    "report": "node tools/report.mjs",
+    "exp:report": "node tools/exp.mjs report",
+    "export": "node tools/export-results.mjs",
+    "check": "node --check server.mjs && for f in lib/*.mjs tools/*.mjs; do node --check $f; done"
+  },
+  "keywords": ["ai-agents", "user-agent", "bot-detection", "web-bot-auth", "ads", "agentic-commerce", "browser-fingerprinting"],
+  "repository": { "type": "git", "url": "https://github.com/HamedMP/agent-ua-lab" }
+}

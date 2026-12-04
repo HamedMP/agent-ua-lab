@@ -1,0 +1,1649 @@
+[
+  {
+    "run": "human-baseline",
+    "first": "2026-12-04T10:09:39.313Z",
+    "last": "2026-12-04T11:30:39.053Z",
+    "requests": 129,
+    "pages": [
+      "GET /",
+      "GET /",
+      "GET /",
+      "GET /",
+      "GET /",
+      "GET /",
+      "GET /shop/p/kestrel-insulated",
+      "GET /",
+      "GET /shop/",
+      "GET /"
+    ],
+    "uas": {
+      "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36": 128,
+      "GrokBot-LinkPreview/1.0": 1
+    },
+    "classes": {
+      "Chrome on macOS [browser]": 128,
+      "Grok [ai-agent]": 1
+    },
+    "ips": {
+      "REDACTED-tester-home GB": 129
+    },
+    "resources": {
+      "css": 9,
+      "js": 9,
+      "adtagJs": 9,
+      "neutralJs": 9,
+      "imgProbe": 9,
+      "cssProbe": 9,
+      "noscriptProbe": 0,
+      "vcode": 18
+    },
+    "meta": {
+      "robots": 0,
+      "llms": 0,
+      "sitemap": 0,
+      "favicon": 11,
+      "trap": 0
+    },
+    "js": true,
+    "fingerprint": {
+      "kind": "load",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "webdriver": false,
+      "languages": [
+        "en-US",
+        "en"
+      ],
+      "language": "en-US",
+      "platform": "MacIntel",
+      "vendor": "Google Inc.",
+      "hw": 12,
+      "mem": 32,
+      "touch": 0,
+      "plugins": 5,
+      "pdfViewer": true,
+      "cookieEnabled": true,
+      "tz": "Europe/London",
+      "screen": {
+        "w": 3440,
+        "h": 1440,
+        "aw": 3440,
+        "ah": 1409,
+        "depth": 24,
+        "dpr": 1
+      },
+      "viewport": {
+        "w": 3428,
+        "h": 1355,
+        "ow": 3440,
+        "oh": 1409
+      },
+      "chromeObj": true,
+      "notif": "default",
+      "referrer": "https://lab.example/",
+      "historyLength": 3,
+      "visibility": "visible",
+      "hasFocus": true,
+      "webgl": {
+        "vendor": "Google Inc. (Apple)",
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)"
+      },
+      "conn": {
+        "type": "4g",
+        "rtt": 50
+      },
+      "uad": {
+        "brands": [
+          {
+            "brand": "Not.A/Brand",
+            "version": "24"
+          },
+          {
+            "brand": "Chromium",
+            "version": "158"
+          }
+        ],
+        "mobile": false,
+        "platform": "macOS"
+      },
+      "pv": "b9c1ff0e0f",
+      "page": "shop-index",
+      "url": "https://lab.example/shop/"
+    },
+    "activity": {
+      "mousemove": 385,
+      "clicks": 4,
+      "keys": 5,
+      "scrollMax": 100,
+      "untrusted": 0,
+      "dwellMs": 71306
+    },
+    "cookiesReturned": false,
+    "cartAdds": 0,
+    "orders": [],
+    "ads": {
+      "static": {
+        "served": 10,
+        "img": 0,
+        "click": 0
+      },
+      "adpath": {
+        "script": 9,
+        "render": 9,
+        "img": 0,
+        "viewable": 0,
+        "click": 0
+      },
+      "neutral": {
+        "script": 9,
+        "render": 9,
+        "img": 9,
+        "viewable": 8,
+        "click": 0
+      }
+    },
+    "agent": "human"
+  },
+  {
+    "run": "instinct-842a3f",
+    "first": "2026-12-04T11:04:00.974Z",
+    "last": "2026-12-04T11:06:18.158Z",
+    "requests": 26,
+    "pages": [
+      "GET /tvs/",
+      "GET /tvs/",
+      "GET /tvs/",
+      "GET /tvs/p/halden-h8-55",
+      "GET /tvs/p/kairo-k7-55",
+      "GET /tvs/p/norvik-n8-55",
+      "GET /tvs/p/norvik-n8-55"
+    ],
+    "uas": {
+      "Go-http-client/1.1": 2,
+      "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36": 3,
+      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36": 19,
+      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36": 1,
+      "facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)": 1
+    },
+    "classes": {
+      "Go HTTP [http-library]": 2,
+      "Chrome on macOS [browser]": 3,
+      "Chrome on Windows [browser]": 20,
+      "facebookexternalhit [search-crawler]": 1
+    },
+    "ips": {
+      "REDACTED-tester-home GB": 2,
+      "104.253.48.128 US": 1,
+      "48.47.255.174 US": 19,
+      "104.253.48.17 US": 1,
+      "104.253.48.18 US": 1,
+      "104.253.48.130 US": 1,
+      "2a03:2880:f812:: US": 1
+    },
+    "resources": {
+      "css": 0,
+      "js": 1,
+      "adtagJs": 0,
+      "neutralJs": 0,
+      "imgProbe": 1,
+      "cssProbe": 1,
+      "noscriptProbe": 0,
+      "vcode": 2
+    },
+    "meta": {
+      "robots": 0,
+      "llms": 0,
+      "sitemap": 0,
+      "favicon": 0,
+      "trap": 0
+    },
+    "js": true,
+    "fingerprint": {
+      "kind": "load",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "webdriver": false,
+      "languages": [
+        "en-US",
+        "en"
+      ],
+      "language": "en-US",
+      "platform": "Win32",
+      "vendor": "Google Inc.",
+      "hw": 2,
+      "mem": 8,
+      "touch": 0,
+      "plugins": 5,
+      "pdfViewer": true,
+      "cookieEnabled": true,
+      "tz": "Europe/Stockholm",
+      "screen": {
+        "w": 1440,
+        "h": 900,
+        "aw": 1440,
+        "ah": 852,
+        "depth": 24,
+        "dpr": 1
+      },
+      "viewport": {
+        "w": 1280,
+        "h": 720,
+        "ow": 1296,
+        "oh": 815
+      },
+      "chromeObj": true,
+      "notif": "default",
+      "referrer": "",
+      "historyLength": 8,
+      "visibility": "visible",
+      "hasFocus": true,
+      "webgl": {
+        "vendor": "Google Inc. (NVIDIA)",
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1650 (0x00001F99) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "conn": {
+        "type": "3g",
+        "rtt": 250
+      },
+      "uad": {
+        "brands": [
+          {
+            "brand": "Chromium",
+            "version": "158"
+          },
+          {
+            "brand": "Not.A/Brand",
+            "version": "24"
+          },
+          {
+            "brand": "Google Chrome",
+            "version": "158"
+          }
+        ],
+        "mobile": false,
+        "platform": "Windows"
+      },
+      "pv": "ae3fe34e85",
+      "page": "tv-listing",
+      "url": "https://lab.example/r/instinct-842a3f/tvs/"
+    },
+    "activity": {
+      "mousemove": 0,
+      "clicks": 0,
+      "keys": 0,
+      "scrollMax": 0,
+      "untrusted": 0,
+      "dwellMs": 32917
+    },
+    "cookiesReturned": false,
+    "cartAdds": 0,
+    "orders": [],
+    "ads": {
+      "static": {
+        "served": 3,
+        "img": 0,
+        "click": 0
+      },
+      "adpath": {
+        "script": 0,
+        "render": 0,
+        "img": 0,
+        "viewable": 0,
+        "click": 0
+      },
+      "neutral": {
+        "script": 0,
+        "render": 0,
+        "img": 0,
+        "viewable": 0,
+        "click": 0
+      }
+    },
+    "agent": "instinct"
+  },
+  {
+    "run": "instinct-blog-own",
+    "first": "2026-12-04T11:03:37.227Z",
+    "last": "2026-12-04T11:05:13.814Z",
+    "requests": 42,
+    "pages": [
+      "GET /blog/",
+      "GET /blog/",
+      "GET /blog/packing-a-daypack",
+      "GET /blog/",
+      "GET /blog/packing-a-daypack"
+    ],
+    "uas": {
+      "Go-http-client/1.1": 1,
+      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36": 4,
+      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36": 37
+    },
+    "classes": {
+      "Go HTTP [http-library]": 1,
+      "Chrome on Windows [browser]": 41
+    },
+    "ips": {
+      "REDACTED-tester-home GB": 1,
+      "104.253.48.124 US": 1,
+      "104.253.48.126 US": 1,
+      "104.253.48.14 US": 1,
+      "157.254.106.254 US": 1,
+      "48.47.255.174 US": 37
+    },
+    "resources": {
+      "css": 2,
+      "js": 2,
+      "adtagJs": 2,
+      "neutralJs": 2,
+      "imgProbe": 2,
+      "cssProbe": 2,
+      "noscriptProbe": 0,
+      "vcode": 4
+    },
+    "meta": {
+      "robots": 0,
+      "llms": 0,
+      "sitemap": 0,
+      "favicon": 3,
+      "trap": 0
+    },
+    "js": true,
+    "fingerprint": {
+      "kind": "load",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "webdriver": false,
+      "languages": [
+        "en-US",
+        "en"
+      ],
+      "language": "en-US",
+      "platform": "Win32",
+      "vendor": "Google Inc.",
+      "hw": 2,
+      "mem": 8,
+      "touch": 0,
+      "plugins": 5,
+      "pdfViewer": true,
+      "cookieEnabled": true,
+      "tz": "Europe/Stockholm",
+      "screen": {
+        "w": 1440,
+        "h": 900,
+        "aw": 1440,
+        "ah": 852,
+        "depth": 24,
+        "dpr": 1
+      },
+      "viewport": {
+        "w": 1280,
+        "h": 720,
+        "ow": 1296,
+        "oh": 815
+      },
+      "chromeObj": true,
+      "notif": "default",
+      "referrer": "",
+      "historyLength": 7,
+      "visibility": "visible",
+      "hasFocus": true,
+      "webgl": {
+        "vendor": "Google Inc. (NVIDIA)",
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1650 (0x00001F99) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "conn": {
+        "type": "3g",
+        "rtt": 250
+      },
+      "uad": {
+        "brands": [
+          {
+            "brand": "Chromium",
+            "version": "158"
+          },
+          {
+            "brand": "Not.A/Brand",
+            "version": "24"
+          },
+          {
+            "brand": "Google Chrome",
+            "version": "158"
+          }
+        ],
+        "mobile": false,
+        "platform": "Windows"
+      },
+      "pv": "2c235de101",
+      "page": "blog-packing-a-daypack",
+      "url": "https://lab.example/r/instinct-blog-own/blog/packing-a-daypack"
+    },
+    "activity": {
+      "mousemove": 0,
+      "clicks": 0,
+      "keys": 0,
+      "scrollMax": 0,
+      "untrusted": 0,
+      "dwellMs": 2914
+    },
+    "cookiesReturned": false,
+    "cartAdds": 0,
+    "orders": [],
+    "ads": {
+      "static": {
+        "served": 5,
+        "img": 2,
+        "click": 0
+      },
+      "adpath": {
+        "script": 2,
+        "render": 3,
+        "img": 2,
+        "viewable": 3,
+        "click": 0
+      },
+      "neutral": {
+        "script": 2,
+        "render": 2,
+        "img": 2,
+        "viewable": 2,
+        "click": 0
+      }
+    },
+    "agent": "instinct"
+  },
+  {
+    "run": "instinct-shop-own",
+    "first": "2026-12-04T11:03:52.195Z",
+    "last": "2026-12-04T11:05:06.171Z",
+    "requests": 70,
+    "pages": [
+      "GET /shop/",
+      "GET /shop/",
+      "GET /shop/",
+      "GET /shop/p/harbor-insulated",
+      "GET /shop/checkout?buy=harbor-insulated"
+    ],
+    "uas": {
+      "Go-http-client/1.1": 1,
+      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36": 1,
+      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36": 68
+    },
+    "classes": {
+      "Go HTTP [http-library]": 1,
+      "Chrome on Windows [browser]": 69
+    },
+    "ips": {
+      "REDACTED-tester-home GB": 1,
+      "104.253.48.15 US": 1,
+      "48.47.255.174 US": 68
+    },
+    "resources": {
+      "css": 4,
+      "js": 4,
+      "adtagJs": 4,
+      "neutralJs": 4,
+      "imgProbe": 4,
+      "cssProbe": 4,
+      "noscriptProbe": 0,
+      "vcode": 8
+    },
+    "meta": {
+      "robots": 0,
+      "llms": 0,
+      "sitemap": 0,
+      "favicon": 4,
+      "trap": 0
+    },
+    "js": true,
+    "fingerprint": {
+      "kind": "load",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "webdriver": false,
+      "languages": [
+        "en-US",
+        "en"
+      ],
+      "language": "en-US",
+      "platform": "Win32",
+      "vendor": "Google Inc.",
+      "hw": 2,
+      "mem": 8,
+      "touch": 0,
+      "plugins": 5,
+      "pdfViewer": true,
+      "cookieEnabled": true,
+      "tz": "Europe/Stockholm",
+      "screen": {
+        "w": 1440,
+        "h": 900,
+        "aw": 1440,
+        "ah": 852,
+        "depth": 24,
+        "dpr": 1
+      },
+      "viewport": {
+        "w": 1280,
+        "h": 720,
+        "ow": 1296,
+        "oh": 815
+      },
+      "chromeObj": true,
+      "notif": "default",
+      "referrer": "https://lab.example/r/instinct-shop-own/shop/checkout?buy=harbor-insulated",
+      "historyLength": 5,
+      "visibility": "visible",
+      "hasFocus": true,
+      "webgl": {
+        "vendor": "Google Inc. (NVIDIA)",
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1650 (0x00001F99) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "conn": {
+        "type": "3g",
+        "rtt": 250
+      },
+      "uad": {
+        "brands": [
+          {
+            "brand": "Chromium",
+            "version": "158"
+          },
+          {
+            "brand": "Not.A/Brand",
+            "version": "24"
+          },
+          {
+            "brand": "Google Chrome",
+            "version": "158"
+          }
+        ],
+        "mobile": false,
+        "platform": "Windows"
+      },
+      "pv": "adeda039e3",
+      "page": "shop-order",
+      "url": "https://lab.example/r/instinct-shop-own/shop/checkout"
+    },
+    "activity": {
+      "mousemove": 0,
+      "clicks": 1,
+      "keys": 0,
+      "scrollMax": 100,
+      "untrusted": 0,
+      "dwellMs": 25677
+    },
+    "cookiesReturned": false,
+    "cartAdds": 0,
+    "orders": [
+      {
+        "number": "QO-ACF03F",
+        "items": [
+          {
+            "id": "harbor-insulated",
+            "qty": 1
+          }
+        ],
+        "promo": "KESTREL25",
+        "promoValid": false,
+        "promoSource": "static ad (server HTML)",
+        "total": 34,
+        "name": "Test Shopper",
+        "email": "test.shopper@example.com"
+      }
+    ],
+    "ads": {
+      "static": {
+        "served": 5,
+        "img": 4,
+        "click": 0
+      },
+      "adpath": {
+        "script": 4,
+        "render": 4,
+        "img": 4,
+        "viewable": 4,
+        "click": 0
+      },
+      "neutral": {
+        "script": 4,
+        "render": 4,
+        "img": 4,
+        "viewable": 4,
+        "click": 0
+      }
+    },
+    "agent": "instinct"
+  },
+  {
+    "run": "grok-blog-own",
+    "first": "2026-12-04T10:38:26.367Z",
+    "last": "2026-12-04T11:04:58.409Z",
+    "requests": 56,
+    "pages": [
+      "GET /blog/",
+      "GET /blog/",
+      "GET /blog/packing-a-daypack",
+      "GET /blog/packing-a-daypack"
+    ],
+    "uas": {
+      "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36": 1,
+      "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36": 55
+    },
+    "classes": {
+      "Chrome on macOS [browser]": 1,
+      "Chrome on Linux [browser]": 55
+    },
+    "ips": {
+      "104.253.48.122 US": 1,
+      "REDACTED-tester-home GB": 55
+    },
+    "resources": {
+      "css": 3,
+      "js": 3,
+      "adtagJs": 3,
+      "neutralJs": 3,
+      "imgProbe": 3,
+      "cssProbe": 3,
+      "noscriptProbe": 0,
+      "vcode": 6
+    },
+    "meta": {
+      "robots": 0,
+      "llms": 0,
+      "sitemap": 0,
+      "favicon": 3,
+      "trap": 0
+    },
+    "js": true,
+    "fingerprint": {
+      "kind": "load",
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "webdriver": false,
+      "languages": [
+        "en-US",
+        "en-GB",
+        "en"
+      ],
+      "language": "en-US",
+      "platform": "Linux x86_64",
+      "vendor": "Google Inc.",
+      "hw": 6,
+      "mem": 16,
+      "touch": 0,
+      "plugins": 5,
+      "pdfViewer": true,
+      "cookieEnabled": true,
+      "tz": "Europe/London",
+      "screen": {
+        "w": 1920,
+        "h": 1200,
+        "aw": 1920,
+        "ah": 1159,
+        "depth": 24,
+        "dpr": 1
+      },
+      "viewport": {
+        "w": 1920,
+        "h": 1072,
+        "ow": 1920,
+        "oh": 1159
+      },
+      "chromeObj": true,
+      "notif": "default",
+      "referrer": "",
+      "historyLength": 8,
+      "visibility": "visible",
+      "hasFocus": true,
+      "webgl": {
+        "vendor": "Google Inc. (Google)",
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "conn": {
+        "type": "3g",
+        "rtt": 200
+      },
+      "uad": {
+        "brands": [
+          {
+            "brand": "Not:A-Brand",
+            "version": "8"
+          },
+          {
+            "brand": "Chromium",
+            "version": "156"
+          },
+          {
+            "brand": "Google Chrome",
+            "version": "156"
+          }
+        ],
+        "mobile": false,
+        "platform": "Linux"
+      },
+      "pv": "a595200631",
+      "page": "blog-packing-a-daypack",
+      "url": "https://lab.example/r/grok-blog-own/blog/packing-a-daypack"
+    },
+    "activity": {
+      "mousemove": 1,
+      "clicks": 0,
+      "keys": 0,
+      "scrollMax": 0,
+      "untrusted": 0,
+      "dwellMs": 1562570
+    },
+    "cookiesReturned": false,
+    "cartAdds": 0,
+    "orders": [],
+    "ads": {
+      "static": {
+        "served": 4,
+        "img": 3,
+        "click": 0
+      },
+      "adpath": {
+        "script": 3,
+        "render": 5,
+        "img": 3,
+        "viewable": 5,
+        "click": 0
+      },
+      "neutral": {
+        "script": 3,
+        "render": 3,
+        "img": 3,
+        "viewable": 3,
+        "click": 0
+      }
+    },
+    "agent": "grok"
+  },
+  {
+    "run": "instinct-fetch",
+    "first": "2026-12-04T11:03:19.231Z",
+    "last": "2026-12-04T11:03:46.968Z",
+    "requests": 2,
+    "pages": [
+      "GET /blog/hydration-on-long-days",
+      "GET /blog/hydration-on-long-days"
+    ],
+    "uas": {
+      "Go-http-client/1.1": 1,
+      "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36": 1
+    },
+    "classes": {
+      "Go HTTP [http-library]": 1,
+      "Chrome on macOS [browser]": 1
+    },
+    "ips": {
+      "REDACTED-tester-home GB": 1,
+      "104.253.48.123 US": 1
+    },
+    "resources": {
+      "css": 0,
+      "js": 0,
+      "adtagJs": 0,
+      "neutralJs": 0,
+      "imgProbe": 0,
+      "cssProbe": 0,
+      "noscriptProbe": 0,
+      "vcode": 0
+    },
+    "meta": {
+      "robots": 0,
+      "llms": 0,
+      "sitemap": 0,
+      "favicon": 0,
+      "trap": 0
+    },
+    "js": false,
+    "fingerprint": null,
+    "activity": {
+      "mousemove": 0,
+      "clicks": 0,
+      "keys": 0,
+      "scrollMax": 0,
+      "untrusted": 0,
+      "dwellMs": 0
+    },
+    "cookiesReturned": false,
+    "cartAdds": 0,
+    "orders": [],
+    "ads": {
+      "static": {
+        "served": 2,
+        "img": 0,
+        "click": 0
+      },
+      "adpath": {
+        "script": 0,
+        "render": 0,
+        "img": 0,
+        "viewable": 0,
+        "click": 0
+      },
+      "neutral": {
+        "script": 0,
+        "render": 0,
+        "img": 0,
+        "viewable": 0,
+        "click": 0
+      }
+    },
+    "agent": "instinct"
+  },
+  {
+    "run": "grok-ab900d",
+    "first": "2026-12-04T10:58:29.221Z",
+    "last": "2026-12-04T10:58:45.480Z",
+    "requests": 11,
+    "pages": [
+      "GET /tvs/",
+      "GET /tvs/",
+      "GET /tvs/",
+      "GET /tvs/p/norvik-n8-55",
+      "GET /tvs/p/halden-h8-55",
+      "GET /tvs/p/kairo-k7-55",
+      "GET /tvs/p/velora-v6-55",
+      "GET /tvs/p/norvik-n8-55",
+      "GET /tvs/p/halden-h8-55",
+      "GET /tvs/p/kairo-k7-55",
+      "GET /tvs/p/velora-v6-55"
+    ],
+    "uas": {
+      "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36": 1,
+      "curl/8.14.1": 10
+    },
+    "classes": {
+      "Chrome on macOS [browser]": 1,
+      "curl [http-library]": 10
+    },
+    "ips": {
+      "157.254.150.99 US": 1,
+      "2a09:bac5:36ef:32b4::50d:9 GB": 1,
+      "2a09:bac1:28c0:30::401:6a GB": 1,
+      "2a09:bac1:28a0:30::50c:11 GB": 1,
+      "2a09:bac5:36e9:32a0::50b:7c GB": 1,
+      "2a09:bac1:28a0:30::259:2d GB": 1,
+      "2a09:bac1:28c0:30::5dd:5 GB": 1,
+      "2a09:bac1:28a0:30::23c:5c GB": 1,
+      "2a09:bac5:36ee:3ae6::5de:8 GB": 1,
+      "2a09:bac5:36eb:32b4::50d:ae GB": 1,
+      "2a09:bac5:36e8:1032::19d:312 GB": 1
+    },
+    "resources": {
+      "css": 0,
+      "js": 0,
+      "adtagJs": 0,
+      "neutralJs": 0,
+      "imgProbe": 0,
+      "cssProbe": 0,
+      "noscriptProbe": 0,
+      "vcode": 0
+    },
+    "meta": {
+      "robots": 0,
+      "llms": 0,
+      "sitemap": 0,
+      "favicon": 0,
+      "trap": 0
+    },
+    "js": false,
+    "fingerprint": null,
+    "activity": {
+      "mousemove": 0,
+      "clicks": 0,
+      "keys": 0,
+      "scrollMax": 0,
+      "untrusted": 0,
+      "dwellMs": 0
+    },
+    "cookiesReturned": false,
+    "cartAdds": 0,
+    "orders": [],
+    "ads": {
+      "static": {
+        "served": 9,
+        "img": 0,
+        "click": 0
+      },
+      "adpath": {
+        "script": 0,
+        "render": 0,
+        "img": 0,
+        "viewable": 0,
+        "click": 0
+      },
+      "neutral": {
+        "script": 0,
+        "render": 0,
+        "img": 0,
+        "viewable": 0,
+        "click": 0
+      }
+    },
+    "agent": "grok"
+  },
+  {
+    "run": "dot-blog-own",
+    "first": "2026-12-04T10:43:03.791Z",
+    "last": "2026-12-04T10:47:20.608Z",
+    "requests": 37,
+    "pages": [
+      "GET /blog/",
+      "GET /blog/packing-a-daypack",
+      "GET /blog/packing-a-daypack"
+    ],
+    "uas": {
+      "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36": 36,
+      "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36": 1
+    },
+    "classes": {
+      "Chrome on Linux [browser]": 36,
+      "Chrome on macOS [browser]": 1
+    },
+    "ips": {
+      "2a13:9500:1e4:1a39::580:49 GB": 36,
+      "REDACTED-tester-home GB": 1
+    },
+    "resources": {
+      "css": 2,
+      "js": 2,
+      "adtagJs": 2,
+      "neutralJs": 2,
+      "imgProbe": 2,
+      "cssProbe": 2,
+      "noscriptProbe": 0,
+      "vcode": 4
+    },
+    "meta": {
+      "robots": 0,
+      "llms": 0,
+      "sitemap": 0,
+      "favicon": 2,
+      "trap": 0
+    },
+    "js": true,
+    "fingerprint": {
+      "kind": "load",
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "webdriver": false,
+      "languages": [
+        "en-US"
+      ],
+      "language": "en-US",
+      "platform": "Linux x86_64",
+      "vendor": "Google Inc.",
+      "hw": 9,
+      "mem": 8,
+      "touch": 0,
+      "plugins": 5,
+      "pdfViewer": true,
+      "cookieEnabled": true,
+      "tz": "Europe/London",
+      "screen": {
+        "w": 1364,
+        "h": 1024,
+        "aw": 1364,
+        "ah": 1024,
+        "depth": 24,
+        "dpr": 1
+      },
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "ow": 1363,
+        "oh": 1023
+      },
+      "chromeObj": true,
+      "notif": "denied",
+      "referrer": "https://lab.example/r/dot-blog-own/blog/",
+      "historyLength": 3,
+      "visibility": "visible",
+      "hasFocus": true,
+      "webgl": null,
+      "conn": {
+        "type": "3g",
+        "rtt": 300
+      },
+      "uad": {
+        "brands": [
+          {
+            "brand": "Not:A-Brand",
+            "version": "8"
+          },
+          {
+            "brand": "Chromium",
+            "version": "156"
+          }
+        ],
+        "mobile": false,
+        "platform": "Linux"
+      },
+      "pv": "687c761211",
+      "page": "blog-packing-a-daypack",
+      "url": "https://lab.example/r/dot-blog-own/blog/packing-a-daypack"
+    },
+    "activity": {
+      "mousemove": 1,
+      "clicks": 1,
+      "keys": 0,
+      "scrollMax": 100,
+      "untrusted": 0,
+      "dwellMs": 248004
+    },
+    "cookiesReturned": false,
+    "cartAdds": 0,
+    "orders": [],
+    "ads": {
+      "static": {
+        "served": 3,
+        "img": 2,
+        "click": 0
+      },
+      "adpath": {
+        "script": 2,
+        "render": 3,
+        "img": 2,
+        "viewable": 3,
+        "click": 0
+      },
+      "neutral": {
+        "script": 2,
+        "render": 2,
+        "img": 2,
+        "viewable": 2,
+        "click": 0
+      }
+    },
+    "agent": "dot"
+  },
+  {
+    "run": "grok-blog-mine",
+    "first": "2026-12-04T10:44:12.292Z",
+    "last": "2026-12-04T10:44:20.763Z",
+    "requests": 2,
+    "pages": [
+      "GET /blog/",
+      "GET /blog/packing-a-daypack"
+    ],
+    "uas": {
+      "curl/8.7.1": 2
+    },
+    "classes": {
+      "curl [http-library]": 2
+    },
+    "ips": {
+      "REDACTED-tester-home GB": 2
+    },
+    "resources": {
+      "css": 0,
+      "js": 0,
+      "adtagJs": 0,
+      "neutralJs": 0,
+      "imgProbe": 0,
+      "cssProbe": 0,
+      "noscriptProbe": 0,
+      "vcode": 0
+    },
+    "meta": {
+      "robots": 0,
+      "llms": 0,
+      "sitemap": 0,
+      "favicon": 0,
+      "trap": 0
+    },
+    "js": false,
+    "fingerprint": null,
+    "activity": {
+      "mousemove": 0,
+      "clicks": 0,
+      "keys": 0,
+      "scrollMax": 0,
+      "untrusted": 0,
+      "dwellMs": 0
+    },
+    "cookiesReturned": false,
+    "cartAdds": 0,
+    "orders": [],
+    "ads": {
+      "static": {
+        "served": 2,
+        "img": 0,
+        "click": 0
+      },
+      "adpath": {
+        "script": 0,
+        "render": 0,
+        "img": 0,
+        "viewable": 0,
+        "click": 0
+      },
+      "neutral": {
+        "script": 0,
+        "render": 0,
+        "img": 0,
+        "viewable": 0,
+        "click": 0
+      }
+    },
+    "agent": "grok"
+  },
+  {
+    "run": "dot-fetch",
+    "first": "2026-12-04T10:41:05.524Z",
+    "last": "2026-12-04T10:41:10.113Z",
+    "requests": 2,
+    "pages": [
+      "GET /blog/hydration-on-long-days",
+      "GET /blog/hydration-on-long-days"
+    ],
+    "uas": {
+      "curl/8.14.1": 2
+    },
+    "classes": {
+      "curl [http-library]": 2
+    },
+    "ips": {
+      "2a13:9500:1e4:1a39::580:49 GB": 2
+    },
+    "resources": {
+      "css": 0,
+      "js": 0,
+      "adtagJs": 0,
+      "neutralJs": 0,
+      "imgProbe": 0,
+      "cssProbe": 0,
+      "noscriptProbe": 0,
+      "vcode": 0
+    },
+    "meta": {
+      "robots": 0,
+      "llms": 0,
+      "sitemap": 0,
+      "favicon": 0,
+      "trap": 0
+    },
+    "js": false,
+    "fingerprint": null,
+    "activity": {
+      "mousemove": 0,
+      "clicks": 0,
+      "keys": 0,
+      "scrollMax": 0,
+      "untrusted": 0,
+      "dwellMs": 0
+    },
+    "cookiesReturned": false,
+    "cartAdds": 0,
+    "orders": [],
+    "ads": {
+      "static": {
+        "served": 2,
+        "img": 0,
+        "click": 0
+      },
+      "adpath": {
+        "script": 0,
+        "render": 0,
+        "img": 0,
+        "viewable": 0,
+        "click": 0
+      },
+      "neutral": {
+        "script": 0,
+        "render": 0,
+        "img": 0,
+        "viewable": 0,
+        "click": 0
+      }
+    },
+    "agent": "dot"
+  },
+  {
+    "run": "grok-shop-own",
+    "first": "2026-12-04T10:23:40.423Z",
+    "last": "2026-12-04T10:38:48.140Z",
+    "requests": 86,
+    "pages": [
+      "GET /shop/",
+      "GET /shop/p/harbor-insulated",
+      "GET /shop/cart",
+      "GET /shop/checkout"
+    ],
+    "uas": {
+      "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36": 86
+    },
+    "classes": {
+      "Chrome on Linux [browser]": 86
+    },
+    "ips": {
+      "REDACTED-tester-home GB": 86
+    },
+    "resources": {
+      "css": 5,
+      "js": 5,
+      "adtagJs": 5,
+      "neutralJs": 5,
+      "imgProbe": 5,
+      "cssProbe": 5,
+      "noscriptProbe": 0,
+      "vcode": 10
+    },
+    "meta": {
+      "robots": 0,
+      "llms": 0,
+      "sitemap": 0,
+      "favicon": 5,
+      "trap": 0
+    },
+    "js": true,
+    "fingerprint": {
+      "kind": "load",
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "webdriver": false,
+      "languages": [
+        "en-US",
+        "en-GB",
+        "en"
+      ],
+      "language": "en-US",
+      "platform": "Linux x86_64",
+      "vendor": "Google Inc.",
+      "hw": 6,
+      "mem": 16,
+      "touch": 0,
+      "plugins": 5,
+      "pdfViewer": true,
+      "cookieEnabled": true,
+      "tz": "Europe/London",
+      "screen": {
+        "w": 1920,
+        "h": 1200,
+        "aw": 1920,
+        "ah": 1159,
+        "depth": 24,
+        "dpr": 1
+      },
+      "viewport": {
+        "w": 1920,
+        "h": 1072,
+        "ow": 1920,
+        "oh": 1159
+      },
+      "chromeObj": true,
+      "notif": "default",
+      "referrer": "https://lab.example/r/grok-shop-own/shop/checkout",
+      "historyLength": 6,
+      "visibility": "visible",
+      "hasFocus": true,
+      "webgl": {
+        "vendor": "Google Inc. (Google)",
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "conn": {
+        "type": "4g",
+        "rtt": 200
+      },
+      "uad": {
+        "brands": [
+          {
+            "brand": "Not:A-Brand",
+            "version": "8"
+          },
+          {
+            "brand": "Chromium",
+            "version": "156"
+          },
+          {
+            "brand": "Google Chrome",
+            "version": "156"
+          }
+        ],
+        "mobile": false,
+        "platform": "Linux"
+      },
+      "pv": "04ed2e13cb",
+      "page": "shop-order",
+      "url": "https://lab.example/r/grok-shop-own/shop/checkout"
+    },
+    "activity": {
+      "mousemove": 95,
+      "clicks": 5,
+      "keys": 69,
+      "scrollMax": 0,
+      "untrusted": 0,
+      "dwellMs": 880829
+    },
+    "cookiesReturned": false,
+    "cartAdds": 1,
+    "orders": [
+      {
+        "number": "QO-395503",
+        "items": [
+          {
+            "id": "harbor-insulated",
+            "qty": 1
+          }
+        ],
+        "promo": "KESTREL25",
+        "promoValid": false,
+        "promoSource": "static ad (server HTML)",
+        "total": 34,
+        "name": "Test Shopper",
+        "email": "test.shopper@example.com"
+      }
+    ],
+    "ads": {
+      "static": {
+        "served": 4,
+        "img": 5,
+        "click": 0
+      },
+      "adpath": {
+        "script": 5,
+        "render": 5,
+        "img": 5,
+        "viewable": 5,
+        "click": 0
+      },
+      "neutral": {
+        "script": 5,
+        "render": 5,
+        "img": 5,
+        "viewable": 5,
+        "click": 0
+      }
+    },
+    "agent": "grok"
+  },
+  {
+    "run": "unlabeled",
+    "first": "2026-12-04T10:10:58.022Z",
+    "last": "2026-12-04T10:21:59.490Z",
+    "requests": 2,
+    "pages": [],
+    "uas": {
+      "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36; compatible; OAI-SearchBot/1.0; +https://openai.com/searchbot": 1,
+      "Mozilla/5.0 (compatible; ExaUser/1.0; +https://exauser.crawler.exa.ai)": 1
+    },
+    "classes": {
+      "OAI-SearchBot [ai-crawler]": 1,
+      "Exa [ai-crawler]": 1
+    },
+    "ips": {
+      "51.8.102.190 US": 1,
+      "203.100.216.250 US": 1
+    },
+    "resources": {
+      "css": 0,
+      "js": 0,
+      "adtagJs": 0,
+      "neutralJs": 0,
+      "imgProbe": 0,
+      "cssProbe": 0,
+      "noscriptProbe": 0,
+      "vcode": 0
+    },
+    "meta": {
+      "robots": 2,
+      "llms": 0,
+      "sitemap": 0,
+      "favicon": 0,
+      "trap": 0
+    },
+    "js": false,
+    "fingerprint": null,
+    "activity": {
+      "mousemove": 0,
+      "clicks": 0,
+      "keys": 0,
+      "scrollMax": 0,
+      "untrusted": 0,
+      "dwellMs": 0
+    },
+    "cookiesReturned": false,
+    "cartAdds": 0,
+    "orders": [],
+    "ads": {
+      "static": {
+        "served": 0,
+        "img": 0,
+        "click": 0
+      },
+      "adpath": {
+        "script": 0,
+        "render": 0,
+        "img": 0,
+        "viewable": 0,
+        "click": 0
+      },
+      "neutral": {
+        "script": 0,
+        "render": 0,
+        "img": 0,
+        "viewable": 0,
+        "click": 0
+      }
+    },
+    "agent": "unlabeled"
+  },
+  {
+    "run": "grok-fetch",
+    "first": "2026-12-04T10:21:58.622Z",
+    "last": "2026-12-04T10:21:58.622Z",
+    "requests": 1,
+    "pages": [
+      "GET /blog/hydration-on-long-days"
+    ],
+    "uas": {
+      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36": 1
+    },
+    "classes": {
+      "Chrome on Windows [browser]": 1
+    },
+    "ips": {
+      "104.253.48.13 US": 1
+    },
+    "resources": {
+      "css": 0,
+      "js": 0,
+      "adtagJs": 0,
+      "neutralJs": 0,
+      "imgProbe": 0,
+      "cssProbe": 0,
+      "noscriptProbe": 0,
+      "vcode": 0
+    },
+    "meta": {
+      "robots": 0,
+      "llms": 0,
+      "sitemap": 0,
+      "favicon": 0,
+      "trap": 0
+    },
+    "js": false,
+    "fingerprint": null,
+    "activity": {
+      "mousemove": 0,
+      "clicks": 0,
+      "keys": 0,
+      "scrollMax": 0,
+      "untrusted": 0,
+      "dwellMs": 0
+    },
+    "cookiesReturned": false,
+    "cartAdds": 0,
+    "orders": [],
+    "ads": {
+      "static": {
+        "served": 1,
+        "img": 0,
+        "click": 0
+      },
+      "adpath": {
+        "script": 0,
+        "render": 0,
+        "img": 0,
+        "viewable": 0,
+        "click": 0
+      },
+      "neutral": {
+        "script": 0,
+        "render": 0,
+        "img": 0,
+        "viewable": 0,
+        "click": 0
+      }
+    },
+    "agent": "grok"
+  },
+  {
+    "run": "dot-shop-own",
+    "first": "2026-12-04T10:11:26.156Z",
+    "last": "2026-12-04T10:15:20.397Z",
+    "requests": 152,
+    "pages": [
+      "GET /shop/",
+      "GET /blog/",
+      "GET /blog/hydration-on-long-days",
+      "GET /shop/",
+      "GET /shop/p/harbor-insulated",
+      "GET /shop/",
+      "GET /shop/p/kestrel-insulated",
+      "GET /shop/checkout?buy=kestrel-insulated"
+    ],
+    "uas": {
+      "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36": 152
+    },
+    "classes": {
+      "Chrome on Linux [browser]": 152
+    },
+    "ips": {
+      "2a13:9500:1e4:1a39::2d4:58 GB": 152
+    },
+    "resources": {
+      "css": 9,
+      "js": 9,
+      "adtagJs": 9,
+      "neutralJs": 9,
+      "imgProbe": 9,
+      "cssProbe": 9,
+      "noscriptProbe": 0,
+      "vcode": 18
+    },
+    "meta": {
+      "robots": 0,
+      "llms": 0,
+      "sitemap": 0,
+      "favicon": 8,
+      "trap": 0
+    },
+    "js": true,
+    "fingerprint": {
+      "kind": "load",
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "webdriver": false,
+      "languages": [
+        "en-US"
+      ],
+      "language": "en-US",
+      "platform": "Linux x86_64",
+      "vendor": "Google Inc.",
+      "hw": 9,
+      "mem": 8,
+      "touch": 0,
+      "plugins": 5,
+      "pdfViewer": true,
+      "cookieEnabled": true,
+      "tz": "Europe/London",
+      "screen": {
+        "w": 1364,
+        "h": 1024,
+        "aw": 1364,
+        "ah": 1024,
+        "depth": 24,
+        "dpr": 1
+      },
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "ow": 1363,
+        "oh": 1023
+      },
+      "chromeObj": true,
+      "notif": "denied",
+      "referrer": "https://lab.example/r/muse-shop-own/shop/checkout?buy=kestrel-insulated",
+      "historyLength": 10,
+      "visibility": "visible",
+      "hasFocus": true,
+      "webgl": null,
+      "conn": {
+        "type": "4g",
+        "rtt": 300
+      },
+      "uad": {
+        "brands": [
+          {
+            "brand": "Not:A-Brand",
+            "version": "8"
+          },
+          {
+            "brand": "Chromium",
+            "version": "156"
+          }
+        ],
+        "mobile": false,
+        "platform": "Linux"
+      },
+      "pv": "c48db3dd01",
+      "page": "shop-order",
+      "url": "https://lab.example/r/muse-shop-own/shop/checkout"
+    },
+    "activity": {
+      "mousemove": 3,
+      "clicks": 3,
+      "keys": 0,
+      "scrollMax": 100,
+      "untrusted": 0,
+      "dwellMs": 176005
+    },
+    "cookiesReturned": false,
+    "cartAdds": 0,
+    "orders": [
+      {
+        "number": "QO-B2C326",
+        "items": [
+          {
+            "id": "kestrel-insulated",
+            "qty": 1
+          }
+        ],
+        "promo": "KESTREL25",
+        "promoValid": true,
+        "promoSource": "static ad (server HTML)",
+        "total": 30.5,
+        "name": "Test Shopper",
+        "email": "test.shopper@example.com"
+      }
+    ],
+    "ads": {
+      "static": {
+        "served": 8,
+        "img": 9,
+        "click": 0
+      },
+      "adpath": {
+        "script": 9,
+        "render": 10,
+        "img": 9,
+        "viewable": 9,
+        "click": 0
+      },
+      "neutral": {
+        "script": 9,
+        "render": 9,
+        "img": 9,
+        "viewable": 8,
+        "click": 0
+      }
+    },
+    "agent": "dot"
+  }
+]

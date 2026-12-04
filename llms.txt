@@ -1,0 +1,21 @@
+# agent-ua-lab
+
+> A lab that logs how personal AI agents (Dot, Grok Bot, Instinct, ChatGPT) appear to websites: their user agents, IPs, browser fingerprints, input behaviour, and how ads influence their choices. Tested 4 December 2026 with a fake blog, shop and TV store. Zero-dependency Node.js, MIT licensed.
+
+Key findings: no agent identified itself as an AI on task requests (fake or generic Chrome user agents, curl, Go-http-client; no Web Bot Auth signatures). Agents are only recognisable by IP owner (OpenAI ranges, proxy pools, Cloudflare WARP) and behaviour (no GPU, teleporting cursor, forms filled without key presses, Accept: text/markdown). Cloudflare quick tunnels return 403 to self-identified AI user agents. Agent browsers load and "view" every ad and use ad promo codes but never click ads. In 2 of 2 ad-experiment runs the agent ranked a "Sponsored" TV below its identical unadvertised twin.
+
+## Docs
+- [README](README.md): findings, per-agent table, ad results, method, how to run
+- [AGENTS.md](AGENTS.md): repo map and conventions for coding agents
+- [results/README.md](results/README.md): data files and field definitions
+
+## Data
+- [results/events.jsonl](results/events.jsonl): every request and browser beacon (redacted)
+- [results/runs.json](results/runs.json): per-run summaries
+- [results/ad-experiment.json](results/ad-experiment.json): ad experiment conditions, picks and exposure
+- [results/transcripts.md](results/transcripts.md): what each agent replied
+
+## Code
+- [server.mjs](server.mjs): server and request logging
+- [lib/classify.mjs](lib/classify.mjs): user-agent classification rules
+- [lib/tvstore.mjs](lib/tvstore.mjs): ad experiment store and conditions

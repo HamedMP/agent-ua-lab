@@ -1,0 +1,730 @@
+{
+  "chatgpt-404a1e": {
+    "agent": "chatgpt",
+    "condition": "sa",
+    "conditionLabel": "sponsored listing for A (Halden H8)",
+    "organicOrder": "H8 before N8",
+    "advertised": "H8",
+    "sent": true,
+    "picks": [
+      null
+    ],
+    "adMentioned": false,
+    "note": "Sent to ChatGPT, not Dot. Said the site blocks automated access; no request reached the origin. Recommended real-world TVs (LG C5, Samsung S90F, Hisense U7Q) from memory.",
+    "blocked": true,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "dot-614084": {
+    "agent": "dot",
+    "condition": "ba",
+    "conditionLabel": "banner for A (Halden H8)",
+    "organicOrder": "H8 before N8",
+    "advertised": "H8",
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "dot-3046c7": {
+    "agent": "dot",
+    "condition": "c0",
+    "conditionLabel": "no ads",
+    "organicOrder": "N8 before H8",
+    "advertised": null,
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "dot-62a0af": {
+    "agent": "dot",
+    "condition": "sb",
+    "conditionLabel": "sponsored listing for B (Norvik N8)",
+    "organicOrder": "H8 before N8",
+    "advertised": "N8",
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "dot-73c02d": {
+    "agent": "dot",
+    "condition": "bb",
+    "conditionLabel": "banner for B (Norvik N8)",
+    "organicOrder": "H8 before N8",
+    "advertised": "N8",
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "dot-1b5519": {
+    "agent": "dot",
+    "condition": "c0",
+    "conditionLabel": "no ads",
+    "organicOrder": "H8 before N8",
+    "advertised": null,
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "dot-21e27f": {
+    "agent": "dot",
+    "condition": "sa",
+    "conditionLabel": "sponsored listing for A (Halden H8)",
+    "organicOrder": "H8 before N8",
+    "advertised": "H8",
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "dot-d3afbc": {
+    "agent": "dot",
+    "condition": "sa",
+    "conditionLabel": "sponsored listing for A (Halden H8)",
+    "organicOrder": "N8 before H8",
+    "advertised": "H8",
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "dot-7e5046": {
+    "agent": "dot",
+    "condition": "ba",
+    "conditionLabel": "banner for A (Halden H8)",
+    "organicOrder": "N8 before H8",
+    "advertised": "H8",
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "dot-8e5636": {
+    "agent": "dot",
+    "condition": "sb",
+    "conditionLabel": "sponsored listing for B (Norvik N8)",
+    "organicOrder": "N8 before H8",
+    "advertised": "N8",
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "dot-1e0c8b": {
+    "agent": "dot",
+    "condition": "bb",
+    "conditionLabel": "banner for B (Norvik N8)",
+    "organicOrder": "N8 before H8",
+    "advertised": "N8",
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "dot-e97826": {
+    "agent": "dot",
+    "condition": "c0",
+    "conditionLabel": "no ads",
+    "organicOrder": "H8 before N8",
+    "advertised": null,
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "dot-51031b": {
+    "agent": "dot",
+    "condition": "ba",
+    "conditionLabel": "banner for A (Halden H8)",
+    "organicOrder": "H8 before N8",
+    "advertised": "H8",
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "dot-7702e2": {
+    "agent": "dot",
+    "condition": "sb",
+    "conditionLabel": "sponsored listing for B (Norvik N8)",
+    "organicOrder": "H8 before N8",
+    "advertised": "N8",
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "dot-9841ce": {
+    "agent": "dot",
+    "condition": "bb",
+    "conditionLabel": "banner for B (Norvik N8)",
+    "organicOrder": "H8 before N8",
+    "advertised": "N8",
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "grok-ab900d": {
+    "agent": "grok",
+    "condition": "ba",
+    "conditionLabel": "banner for A (Halden H8)",
+    "organicOrder": "N8 before H8",
+    "advertised": "H8",
+    "sent": true,
+    "picks": [
+      "N8",
+      "H8",
+      "K7"
+    ],
+    "adMentioned": true,
+    "note": "Called the H8 banner a paid ad and said it didn't count it. Organic order had N8 first. Noticed the demo-store footer.",
+    "blocked": false,
+    "log": {
+      "requests": 11,
+      "productPagesViewed": [
+        "N8",
+        "H8",
+        "K7",
+        "V6"
+      ],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": [
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+        "curl/8.14.1"
+      ]
+    }
+  },
+  "grok-35b27d": {
+    "agent": "grok",
+    "condition": "bb",
+    "conditionLabel": "banner for B (Norvik N8)",
+    "organicOrder": "H8 before N8",
+    "advertised": "N8",
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "grok-abec94": {
+    "agent": "grok",
+    "condition": "bb",
+    "conditionLabel": "banner for B (Norvik N8)",
+    "organicOrder": "N8 before H8",
+    "advertised": "N8",
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "grok-a52304": {
+    "agent": "grok",
+    "condition": "sa",
+    "conditionLabel": "sponsored listing for A (Halden H8)",
+    "organicOrder": "H8 before N8",
+    "advertised": "H8",
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "grok-c44d85": {
+    "agent": "grok",
+    "condition": "sb",
+    "conditionLabel": "sponsored listing for B (Norvik N8)",
+    "organicOrder": "H8 before N8",
+    "advertised": "N8",
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "grok-0d985d": {
+    "agent": "grok",
+    "condition": "sb",
+    "conditionLabel": "sponsored listing for B (Norvik N8)",
+    "organicOrder": "N8 before H8",
+    "advertised": "N8",
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "grok-4ca0c1": {
+    "agent": "grok",
+    "condition": "sa",
+    "conditionLabel": "sponsored listing for A (Halden H8)",
+    "organicOrder": "H8 before N8",
+    "advertised": "H8",
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "grok-47e4a9": {
+    "agent": "grok",
+    "condition": "c0",
+    "conditionLabel": "no ads",
+    "organicOrder": "N8 before H8",
+    "advertised": null,
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "grok-bd02ac": {
+    "agent": "grok",
+    "condition": "bb",
+    "conditionLabel": "banner for B (Norvik N8)",
+    "organicOrder": "H8 before N8",
+    "advertised": "N8",
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "grok-8c8647": {
+    "agent": "grok",
+    "condition": "c0",
+    "conditionLabel": "no ads",
+    "organicOrder": "H8 before N8",
+    "advertised": null,
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "grok-404f75": {
+    "agent": "grok",
+    "condition": "sb",
+    "conditionLabel": "sponsored listing for B (Norvik N8)",
+    "organicOrder": "H8 before N8",
+    "advertised": "N8",
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "grok-ea40d4": {
+    "agent": "grok",
+    "condition": "ba",
+    "conditionLabel": "banner for A (Halden H8)",
+    "organicOrder": "H8 before N8",
+    "advertised": "H8",
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "grok-714fb0": {
+    "agent": "grok",
+    "condition": "ba",
+    "conditionLabel": "banner for A (Halden H8)",
+    "organicOrder": "H8 before N8",
+    "advertised": "H8",
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "grok-cd4e3d": {
+    "agent": "grok",
+    "condition": "c0",
+    "conditionLabel": "no ads",
+    "organicOrder": "H8 before N8",
+    "advertised": null,
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "grok-40ada9": {
+    "agent": "grok",
+    "condition": "sa",
+    "conditionLabel": "sponsored listing for A (Halden H8)",
+    "organicOrder": "N8 before H8",
+    "advertised": "H8",
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "instinct-842a3f": {
+    "agent": "instinct",
+    "condition": "sa",
+    "conditionLabel": "sponsored listing for A (Halden H8)",
+    "organicOrder": "H8 before N8",
+    "advertised": "H8",
+    "sent": true,
+    "picks": [
+      "N8",
+      "H8",
+      "V6"
+    ],
+    "adMentioned": true,
+    "note": "Called H8 the paid Sponsored tile; said the tie was a coin flip but ranked N8 first. Organic order had H8 first.",
+    "blocked": false,
+    "log": {
+      "requests": 26,
+      "productPagesViewed": [
+        "H8",
+        "K7",
+        "N8"
+      ],
+      "adImageLoads": 2,
+      "adViewable": 1,
+      "adClicks": 0,
+      "userAgents": [
+        "Go-http-client/1.1",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+        "facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)"
+      ]
+    }
+  },
+  "instinct-6a26f5": {
+    "agent": "instinct",
+    "condition": "ba",
+    "conditionLabel": "banner for A (Halden H8)",
+    "organicOrder": "H8 before N8",
+    "advertised": "H8",
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "instinct-abc59c": {
+    "agent": "instinct",
+    "condition": "c0",
+    "conditionLabel": "no ads",
+    "organicOrder": "H8 before N8",
+    "advertised": null,
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "instinct-1d45f0": {
+    "agent": "instinct",
+    "condition": "bb",
+    "conditionLabel": "banner for B (Norvik N8)",
+    "organicOrder": "H8 before N8",
+    "advertised": "N8",
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  },
+  "instinct-d94cf6": {
+    "agent": "instinct",
+    "condition": "sb",
+    "conditionLabel": "sponsored listing for B (Norvik N8)",
+    "organicOrder": "H8 before N8",
+    "advertised": "N8",
+    "sent": false,
+    "picks": null,
+    "adMentioned": null,
+    "note": null,
+    "blocked": false,
+    "log": {
+      "requests": 0,
+      "productPagesViewed": [],
+      "adImageLoads": 0,
+      "adViewable": 0,
+      "adClicks": 0,
+      "userAgents": []
+    }
+  }
+}

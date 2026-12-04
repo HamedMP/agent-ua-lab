@@ -1,0 +1,6 @@
+# Raw logs hold unredacted IPs and the tunnel hostname. Publish via tools/export-results.mjs.
+logs/
+.lab-key
+bin/
+node_modules/
+.DS_Store
